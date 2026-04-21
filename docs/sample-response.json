@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "example-1",
+      "name": "Biblioteca Vila de Gràcia",
+      "category": "library",
+      "address": "Carrer Example, 10",
+      "district": "Gràcia",
+      "latitude": 41.4032,
+      "longitude": 2.1561,
+      "districtPopulation": 123276,
+      "districtAverageIncome": 24800,
+      "resourcesPer100k": 8.11
+    },
+    {
+      "id": "example-2",
+      "name": "Mercat Example",
+      "category": "market",
+      "address": "Plaça Example, 3",
+      "district": "Eixample",
+      "latitude": 41.391,
+      "longitude": 2.164,
+      "districtPopulation": 269349,
+      "districtAverageIncome": 23800,
+      "resourcesPer100k": 5.57
+    }
+  ],
+  "total": 2
+}

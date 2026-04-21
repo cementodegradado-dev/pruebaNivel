@@ -1,0 +1,72 @@
+[
+  {
+    "district": "Ciutat Vella",
+    "population": 111290,
+    "averageIncome": 16800,
+    "surfaceKm2": 4.5,
+    "normalizedName": "ciutat vella"
+  },
+  {
+    "district": "Eixample",
+    "population": 269349,
+    "averageIncome": 23800,
+    "surfaceKm2": 7.5,
+    "normalizedName": "eixample"
+  },
+  {
+    "district": "Sants-Montjuïc",
+    "population": 183120,
+    "averageIncome": 19850,
+    "surfaceKm2": 21.3,
+    "normalizedName": "sants montjuic"
+  },
+  {
+    "district": "Les Corts",
+    "population": 82272,
+    "averageIncome": 28900,
+    "surfaceKm2": 6.1,
+    "normalizedName": "les corts"
+  },
+  {
+    "district": "Sarrià-Sant Gervasi",
+    "population": 151537,
+    "averageIncome": 36800,
+    "surfaceKm2": 20.1,
+    "normalizedName": "sarria sant gervasi"
+  },
+  {
+    "district": "Gràcia",
+    "population": 123276,
+    "averageIncome": 24800,
+    "surfaceKm2": 4.2,
+    "normalizedName": "gracia"
+  },
+  {
+    "district": "Horta-Guinardó",
+    "population": 173944,
+    "averageIncome": 20300,
+    "surfaceKm2": 11.9,
+    "normalizedName": "horta guinardo"
+  },
+  {
+    "district": "Nou Barris",
+    "population": 173552,
+    "averageIncome": 17650,
+    "surfaceKm2": 8.0,
+    "normalizedName": "nou barris"
+  },
+  {
+    "district": "Sant Andreu",
+    "population": 151537,
+    "averageIncome": 19750,
+    "surfaceKm2": 6.6,
+    "normalizedName": "sant andreu"
+  },
+  {
+    "district": "Sant Martí",
+    "population": 241181,
+    "averageIncome": 21450,
+    "surfaceKm2": 10.8,
+    "normalizedName": "sant marti"
+  }
+]
